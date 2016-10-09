@@ -1,1 +1,1 @@
-**__**Welcome to the redditgag wiki!> ````
+Welcome to the redditgag wiki!
